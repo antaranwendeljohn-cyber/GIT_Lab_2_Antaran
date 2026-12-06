@@ -1,1 +1,3 @@
 # GIT_Lab_2_Antaran
+( CELL 1) FUNCTIONAL ENCAPSULATION
+def greet(
